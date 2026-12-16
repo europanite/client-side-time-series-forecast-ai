@@ -145,7 +145,7 @@ The app supports six locally fitted forecasting modes:
 ---
 
 <!-- ALL_MODEL_EVALUATION:START -->
-### All eight models — matched browser holdout (through 2026-12-15)
+### All eight models — matched browser holdout (through 2026-12-16)
 
 Each sector uses 256 historical closes to predict the same next 16 sessions. Lower MAPE is better.
 The five supervised models use **Direct price** (the browser default); VARMA uses joint recursive forecasting;
@@ -153,17 +153,17 @@ Chronos-2 and TimesFM 2.5 use the selected target series only. Each is run in Ch
 
 | Model | Automakers MAPE ↓ | Banks MAPE ↓ | Electronics MAPE ↓ | Telecom MAPE ↓ | Trading houses MAPE ↓ | Mean MAPE ↓ | Mean sMAPE ↓ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| xgboost | 2.05% | 3.96% | 2.68% | 2.63% | 6.04% | 3.47% | 3.55% |
-| xgboost_bag2 | 2.19% | 2.98% | 2.80% | 2.53% | 5.47% | 3.19% | 3.26% |
-| lightgbm | 3.10% | 3.87% | 1.93% | 3.36% | 5.94% | 3.64% | 3.68% |
-| lightgbm_bag2 | 2.69% | 3.50% | 1.91% | 3.02% | 5.46% | 3.32% | 3.35% |
-| ridge | 3.09% | 2.62% | 2.00% | 2.70% | 3.55% | 2.79% | 2.83% |
-| varma | 14.55% | 40.31% | 9.85% | 6.25% | 24.16% | 19.03% | 22.95% |
-| chronos | 2.46% | 4.32% | 2.55% | 3.07% | 6.95% | 3.87% | 3.97% |
-| timesfm | 3.27% | 4.24% | 2.59% | 2.85% | 8.46% | 4.28% | 4.40% |
-| last_close | 2.84% | 5.14% | 2.54% | 2.35% | 7.06% | 3.99% | 4.09% |
+| xgboost | 3.11% | 4.45% | 2.39% | 2.99% | 6.35% | 3.86% | 3.93% |
+| xgboost_bag2 | 2.24% | 3.76% | 2.10% | 2.25% | 6.49% | 3.37% | 3.44% |
+| lightgbm | 2.98% | 4.55% | 1.58% | 3.13% | 5.96% | 3.64% | 3.67% |
+| lightgbm_bag2 | 2.61% | 3.82% | 1.37% | 2.70% | 6.42% | 3.38% | 3.43% |
+| ridge | 3.24% | 3.56% | 1.50% | 3.47% | 3.26% | 3.00% | 3.03% |
+| varma | 1.66% | 18.35% | 6.45% | 6.82% | 3.57% | 7.37% | 6.97% |
+| chronos | 2.47% | 3.21% | 3.02% | 4.43% | 5.34% | 3.70% | 3.75% |
+| timesfm | 3.49% | 3.27% | 3.24% | 3.86% | 6.56% | 4.08% | 4.16% |
+| last_close | 2.88% | 3.25% | 3.05% | 3.36% | 5.45% | 3.60% | 3.65% |
 
-Protocol: `real-browser-recent-16step-all-eight-v1`; input SHA256: `678e1e04da3b…`; source SHA256: `e2e34fbc83b1…`.
+Protocol: `real-browser-recent-16step-all-eight-v1`; input SHA256: `42eb20cb4273…`; source SHA256: `e2e34fbc83b1…`.
 Scores are retrospective and depend on the evaluated snapshot, not a live prediction audit.
 [Method and reproduction](docs/ALL_MODEL_EVALUATION.md). Full MAE/RMSE, predictions and elapsed times: [`reports/stocks/all-models.json`](reports/stocks/all-models.json).
 <!-- ALL_MODEL_EVALUATION:END -->
