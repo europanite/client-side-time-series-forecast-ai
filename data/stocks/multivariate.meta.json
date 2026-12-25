@@ -1,10 +1,10 @@
 {
   "source": "Yahoo Finance via yfinance",
-  "cutoff_date": "2026-12-24",
-  "retrieved_at_utc": "2026-12-24T16:46:49.680049+00:00",
+  "cutoff_date": "2026-12-25",
+  "retrieved_at_utc": "2026-12-25T16:48:06.973404+00:00",
   "first_date": "2023-12-25",
-  "last_date": "2026-12-23",
-  "sessions": 730,
+  "last_date": "2026-12-24",
+  "sessions": 731,
   "targets": [
     "7203.T",
     "7267.T",
@@ -307,19 +307,19 @@
     }
   },
   "latest_target_quote_dates": {
-    "7203.T": "2026-12-23",
-    "7267.T": "2026-12-23",
-    "7270.T": "2026-12-23",
-    "8306.T": "2026-12-23",
-    "8316.T": "2026-12-23",
-    "8411.T": "2026-12-23",
-    "6758.T": "2026-12-23",
-    "6501.T": "2026-12-23",
-    "6702.T": "2026-12-23",
-    "9432.T": "2026-12-23",
-    "9433.T": "2026-12-23",
-    "8058.T": "2026-12-23",
-    "8031.T": "2026-12-23"
+    "7203.T": "2026-12-24",
+    "7267.T": "2026-12-24",
+    "7270.T": "2026-12-24",
+    "8306.T": "2026-12-24",
+    "8316.T": "2026-12-24",
+    "8411.T": "2026-12-24",
+    "6758.T": "2026-12-24",
+    "6501.T": "2026-12-24",
+    "6702.T": "2026-12-24",
+    "9432.T": "2026-12-24",
+    "9433.T": "2026-12-24",
+    "8058.T": "2026-12-24",
+    "8031.T": "2026-12-24"
   },
   "foreign_symbols": [
     "CL=F",
@@ -329,8 +329,8 @@
   "failed_symbols": {
     "^TOPX": "Missing Open or Close bars"
   },
-  "panel_sha256": "451914fb5cedd38ed6d2393f44a7cb4db2cd45f3078b21fab53ae6394dd5ec89",
-  "opens_sha256": "8fded06f36272b520359be1513bbf3c020fc3dd016ff75c1f9ab5fbfc786cd22",
+  "panel_sha256": "b2807fc88f1a694c5a8df10f45c5a966b0ee31b3c72100f7d3d8ce1b751c43ed",
+  "opens_sha256": "a72e08e53571e8bb9f983b4ab512b8f7debccdacc8b53c1623a360dd6c3422ad",
   "opens_file": "multivariate.opens.csv",
   "note": "No predictive finding is inferred by downloading these series."
 }
